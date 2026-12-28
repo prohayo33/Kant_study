@@ -1,0 +1,5 @@
+C. Sakar & Y. Kastro (2018). Online Shoppers Purchasing Intention Dataset. UCI Machine Learning Repository.
+https://doi.org/10.24432/C5F88Q
+https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+1장 원본 CSV 유지. 학습 모델과 테스트 요청은 분할·가공 결과입니다.

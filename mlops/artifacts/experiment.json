@@ -1,0 +1,15 @@
+{
+  "dataset": "sklearn.datasets.load_iris",
+  "model": "LogisticRegression",
+  "parameters": {
+    "random_state": 42,
+    "max_iter": 1000,
+    "test_size": 0.2
+  },
+  "metrics": {
+    "accuracy": 0.9333333333333333,
+    "f1_macro": 0.9333333333333332
+  },
+  "sklearn_version": "1.10.0",
+  "model_path": "artifacts\\iris_model.joblib"
+}
