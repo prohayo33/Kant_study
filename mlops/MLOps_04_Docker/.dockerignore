@@ -1,0 +1,9 @@
+*
+!app.py
+!agent.py
+!model.joblib
+!requirements.txt
+!Dockerfile
+!data/
+data/*
+!data/documents.csv

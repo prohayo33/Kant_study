@@ -1,0 +1,132 @@
+INFO:     Started server process [8]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8213 (Press CTRL+C to quit)
+{"request_id": "e7d1dc0ed54a4c568d6687ccc3fb0805", "endpoint": "/health", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 2.48}
+INFO:     127.0.0.1:48304 - "GET /health HTTP/1.1" 200 OK
+{"request_id": "5d716a7db2464676b4586debec6df7c8", "endpoint": "/health", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.73}
+INFO:     127.0.0.1:48314 - "GET /health HTTP/1.1" 200 OK
+{"request_id": "97f1518a08cc4f098218f64c11f3122b", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 20.57}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "ecebfd2eac8a463f89784f85564dc1a9", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 14.55}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "4c17c3f16f45491e923e61d3a76e894f", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.66}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "a2774263f8c84eebb549e5e2154dfc86", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 12.54}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "086ae9e8c73044aba96785999c6cea61", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.48}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "dca002c6e46842dc851e3d612282a01e", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 17.51}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "d46c8c1076524961bc940e9603955577", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 18.92}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "b186b707d6cf44b8ad6b2dde88297c42", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 14.32}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "e2c791bca66948589115fa84e408aafe", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.81}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "b60d6c7115b140f3894d117b0505c380", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 16.33}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "e1fefcd474f54ebdaec50b10ee242de8", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 16.17}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "50c960cd85814d129faa145fba6722ae", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 17.36}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "162e398ac0674434b49ec049292b9949", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 14.62}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "62149561507e4e61930cf0f1f04b3a07", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.81}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "f6eb3d1d998c48c78fbec76505e5bb60", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 14.54}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "81af467ebee44361a48600cf8140d68b", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 12.36}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "ddf11fb556294fabafda35b19b02563f", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.2}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "150a52cb7c27472592907819f96b15ee", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 16.34}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "82be6e95faf54d5b8f67cf89eda13a29", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 15.87}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "db8019dc6c994483b3fe1f408e6d47ea", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.94}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "f015839f59064e948e1a5e69289e8339", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.15}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "983bba7934eb469a9a56f31952414a50", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.42}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "6c2ec17d68ed4ae6bc7e48ae5d565519", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 12.6}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "ed5882e8a296466fb4fbe34b29f10c4e", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.14}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "b3ef8db8bb9c45cea3768f8adbb92682", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.24}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "ed1bf40ae4c746f7ad37d806db84cb47", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.52}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "d7f4df51110e4691bd74e81adb61902b", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.09}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "49e85d359a054dbb8d0fb68f92341f4b", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.3}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "aa24bb2b262a4a1c8d06266e9003f971", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 13.22}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "30b97d7bf12a4a2c8425102441ab9de6", "endpoint": "/predict", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 12.34}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 200 OK
+{"request_id": "0e600292f069402da2546f80933dd683", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.82}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "3582646474b84365822d96bce707bbb3", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 9.12}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "0e4b319857f5412e8ac4e8c5f37bb254", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.32}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "67e34c1a38a4494d9c2d8de825e205f8", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 106.25}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "ebc34ac30c654ec99aeae6ddae857e14", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.69}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "6dfe4b2ac18b4d65b7623e52485f661b", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.79}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "df0d5de9d10e4045b5b003dc85e0c325", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.99}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "fa90a063ab074f07bd6919a092e00b1c", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 5.69}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "b7b8e412cee7437f8b929d0c6c9e55d2", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.68}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "cc6b2ecccb4d487da18eab76c90336c8", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.5}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "1208c459fd9e4ef389a6bce3a316bcbb", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.02}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "e7c50eea9a8f4cc985432ad60ed83ee7", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.4}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "a0ea822335cc4e02b74f935903174723", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.66}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "2944a0936daf4b23b3b87de4f2b82fec", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 5.7}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "e3b71ab96ecb44f09f43230811309fa9", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 7.17}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "8017ee892bae4cac8f03eb09682456bb", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 8.11}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "e9aeb80290754196b892d17ab69ce0d3", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 0.56}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "546ad76568e543cca052d034971c990e", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.71}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "751b0c68190a4926828d80e7f2489b79", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 6.48}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "8688498204d1415a98aef971e94d6c45", "endpoint": "/agent", "status": 200, "model_version": "bab08bfbdb02", "latency_ms": 7.8}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 200 OK
+{"request_id": "d251dc0f9b5346b3860912c92b29e62b", "endpoint": "/agent", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 1.03}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "28e43ba6fc0c49d88939ff33815cfffc", "endpoint": "/agent", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.56}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "d727f5bd5f96409d9143a25c083da4f8", "endpoint": "/agent", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.34}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "67cd7e3233dd4e44a123dbf5a1fa66e4", "endpoint": "/agent", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.5}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "91166343bf8d44c4a42e1e4177df29ff", "endpoint": "/agent", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 2.74}
+INFO:     127.0.0.1:48314 - "POST /agent HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "060d9564dab54bc9a9d5e2060a9fc200", "endpoint": "/predict", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.53}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "75f66a4c5e13492e90ec325474df720d", "endpoint": "/predict", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.44}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "a97ebc820a554a61a9a6f44043ade7fd", "endpoint": "/predict", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.3}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "bdcccc9a463c4832aec9ba7f60a2da1b", "endpoint": "/predict", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.52}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+{"request_id": "c7054c6eacb143da94fbe6b4649a8703", "endpoint": "/predict", "status": 422, "model_version": "bab08bfbdb02", "latency_ms": 0.4}
+INFO:     127.0.0.1:48314 - "POST /predict HTTP/1.1" 422 Unprocessable Entity
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8]

@@ -1,0 +1,6 @@
+Park et al. (2021), KLUE: Korean Language Understanding Evaluation. KLUE-MRC.
+https://github.com/KLUE-benchmark/KLUE
+https://huggingface.co/datasets/klue/klue/tree/main/mrc
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+2장 원본 Parquet 두 개를 보존했습니다. 한국어 원문과 질문을 추출·재배열하고 식별자를 추가했습니다.
+KLUE 기반 문서, 질문, 평가표 및 파생 데이터에 동일한 CC BY-SA 4.0을 적용합니다. 재배포 시 출처·변경 사항·라이선스를 함께 유지하세요.
